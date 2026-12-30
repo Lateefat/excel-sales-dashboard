@@ -6,6 +6,8 @@ This was a practice task from my Data Analytics class at TS Academy. The sales d
 
 ![Sales dashboard](dashboard.png)
 
+The Excel file isn't included here. The picture shows the finished dashboard.
+
 ## The data
 
 - 2,098 sales records
